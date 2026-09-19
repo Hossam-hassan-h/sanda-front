@@ -100,7 +100,7 @@ export default function Landing() {
             </div>
           </div>
           <div className="relative z-10 mx-auto w-full max-w-[430px] sm:max-w-[620px] md:max-w-[780px] lg:mx-0 lg:w-[125%] lg:max-w-none lg:translate-x-8 xl:w-[135%] xl:translate-x-12">
-            <div className="absolute inset-x-8 inset-y-10 rounded-full bg-blue-500/20 blur-3xl" />
+            <div className="absolute inset-x-8 inset-y-10 rounded-full bg-teal-500/20 blur-3xl" />
             <div className="absolute inset-x-20 inset-y-20 rounded-full bg-white/5 blur-2xl" />
             <img
               src="/assets/images/sanda-hero-workers.png"
